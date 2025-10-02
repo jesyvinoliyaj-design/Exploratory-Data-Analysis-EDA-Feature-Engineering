@@ -1,0 +1,21 @@
+Employee ID,Age,Salary,Job Role,Department,Work Hours,Satisfaction Score,Attrition
+101,28,50000,Engineer,IT,40,8,Yes
+102,35,70000,Manager,HR,45,6,No
+103,29,48000,Engineer,Finance,42,5,Yes
+104,41,90000,Senior Engineer,IT,50,7,No
+105,36,75000,Manager,Sales,47,6,No
+106,30,52000,Engineer,IT,44,4,Yes
+107,38,80000,Senior Engineer,Finance,46,7,No
+108,27,45000,Technician,IT,39,5,Yes
+109,34,68000,Analyst,HR,43,6,No
+110,40,85000,Manager,Finance,48,7,No
+111,26,42000,Technician,Sales,41,4,Yes
+112,33,60000,Analyst,Finance,42,5,Yes
+113,37,78000,Senior Engineer,Sales,46,6,No
+114,29,50000,Engineer,IT,43,5,Yes
+115,45,95000,Manager,HR,50,8,No
+116,31,55000,Engineer,Finance,44,5,Yes
+117,39,82000,Senior Engineer,IT,47,7,No
+118,28,47000,Technician,Sales,40,4,Yes
+119,36,70000,Analyst,Finance,45,6,No
+120,32,58000,Engineer,IT,42,5,Yes
